@@ -128,7 +128,7 @@ services:
           memory: 32M
 
   alloy:
-    image: grafana/alloy:v1.22.0
+    image: grafana/alloy:v1.22.1
     user: root
     # Expose Alloy's UDP port to receive syslog messages and TCP ports for OpenTelemetry ingestion
     ports:
